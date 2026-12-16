@@ -1,0 +1,4 @@
+Myntra Order ID,Packet ID,Order Created Date,Line Status,Seller SKU Code,HSN Code,Taxable Amount,CGST Amount,SGST Amount,IGST Amount,Myntra Commission,Logistics Fee,TCS Amount,TDS Amount,Net Settlement,Customer State
+MYN-880011,PKT-501,2026-11-06,Delivered,MYN-JACKET-01,6201,2200.00,198.00,198.00,0.00,-264.00,-75.00,-22.00,-22.00,2213.00,Maharashtra
+MYN-880012,PKT-502,2026-11-11,Delivered,MYN-JEANS-02,6203,1800.00,0.00,0.00,324.00,-216.00,-70.00,-18.00,-18.00,1802.00,Tamil Nadu
+MYN-880013,PKT-503,2026-11-17,Returned,MYN-JEANS-02,6203,1800.00,0.00,0.00,324.00,0.00,0.00,0.00,0.00,-2124.00,Tamil Nadu
