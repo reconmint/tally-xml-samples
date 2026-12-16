@@ -1,0 +1,4 @@
+amazon-order-id,shipment-id,posted-date,transaction-type,sku,hsn/sac,tax exclusive gross,cgst tax,sgst tax,igst tax,referral fee,fba per unit fulfillment fee,tcs,tds,total,ship to state
+408-1111111-1111111,SHP-101,2026-11-05,Order,AMZ-TSHIRT-BLK,6109,1000.00,90.00,90.00,0.00,-150.00,-50.00,-10.00,-10.00,960.00,Maharashtra
+408-2222222-2222222,SHP-102,2026-11-08,Order,AMZ-KURTA-BLU,6204,2000.00,0.00,0.00,360.00,-300.00,-80.00,-20.00,-20.00,1940.00,Karnataka
+408-3333333-3333333,SHP-103,2026-11-14,Refund,AMZ-TSHIRT-BLK,6109,1000.00,90.00,90.00,0.00,0.00,0.00,0.00,0.00,-1180.00,Maharashtra
