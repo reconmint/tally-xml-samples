@@ -1,0 +1,4 @@
+Order ID,Order Item ID,Buyer Invoice Date,Order Status,Seller SKU,HSN Code,Total Taxable Value,CGST Amount,SGST Amount,IGST Amount,Marketplace Fee,Shipping Fee,TCS Amount,TDS Amount,Bank Settlement Value,Customer's Delivery State
+OD3300112201,OI3300112201,2026-11-04,Delivered,FK-SHIRT-01,6205,1500.00,135.00,135.00,0.00,-180.00,-65.00,-15.00,-15.00,1495.00,Maharashtra
+OD3300112202,OI3300112202,2026-11-09,Delivered,FK-DRESS-02,6204,2500.00,0.00,0.00,450.00,-300.00,-90.00,-25.00,-25.00,2510.00,Delhi
+OD3300112203,OI3300112203,2026-11-16,Return,FK-SHIRT-01,6205,1500.00,135.00,135.00,0.00,0.00,-50.00,0.00,0.00,-1820.00,Maharashtra
